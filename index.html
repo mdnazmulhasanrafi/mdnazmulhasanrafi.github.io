@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#06332F">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Md Nazmul Hasan Rafi — Civil Engineering, AUST</title>
 <meta name="description" content="Md Nazmul Hasan Rafi is a part-time Lecturer in Civil Engineering at AUST, Dhaka, and an M.Sc. student at BUET, working on road crash severity prediction with machine learning, traffic microsimulation, and transport data analysis.">
@@ -13,8 +15,9 @@
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
-  --paper:#F7F7F4;--card:#FFFFFF;--ink:#14171A;--body:#2B3238;--muted:#5C6470;
-  --rule:#DCDDD7;--accent:#14504B;--accent-dark:#0E3E3A;--accent-soft:#14504B14;
+  --paper:#F1F8F6;--card:#FFFFFF;--ink:#0B1F24;--body:#1F2D33;--muted:#48575E;
+  --rule:#CBDEDA;--accent:#087568;--accent-dark:#055A50;--accent-soft:#08756817;
+  --deep:#06332F;--gold:#FFC145;
   --serif:"Newsreader",Georgia,serif;--sans:"Inter",system-ui,-apple-system,sans-serif;
   --mono:"IBM Plex Mono",ui-monospace,monospace;--maxw:1060px;
 }
@@ -174,6 +177,47 @@ footer{border-top:1px solid var(--rule);padding:22px 0 46px;font-family:var(--mo
   .brand{font-size:16px}
   .bar{gap:14px}
 }
+/* Colour layer: dark hero, brighter accents */
+header{background:var(--deep);border-bottom:none;backdrop-filter:none}
+.brand{color:#fff}
+.menu a{color:#B9D6D0}
+.menu a:hover{color:#fff}
+.menu a.on{color:var(--gold);border-color:var(--gold)}
+.hero{background:var(--deep);box-shadow:0 0 0 100vmax var(--deep);clip-path:inset(0 -100vmax)}
+.hero .accent-rule{width:60px;height:4px;border-radius:2px;background:var(--gold)}
+.hero .kicker{color:var(--gold);font-weight:500}
+.hero h1{color:#fff;font-weight:400}
+.hero p.lede{color:#DCEBE8}
+.hero .btn{background:transparent;color:#fff;border-color:#FFFFFF73}
+.hero .btn:hover{border-color:var(--gold);color:var(--gold)}
+.hero .btn.solid{background:var(--gold);border-color:var(--gold);color:#1E1600;font-weight:500}
+.hero .btn.solid:hover{background:#FFD27A;color:#1E1600}
+.hero .portrait{background:var(--gold);border:none;border-radius:8px}
+.hero .portrait img{border-radius:4px}
+.hero :focus-visible,header :focus-visible{outline-color:var(--gold)}
+h2{font-weight:500;font-size:32px}
+h2::after{content:"";display:block;width:44px;height:4px;border-radius:2px;background:var(--gold);margin:8px 0 12px}
+.sub,.when,.year{color:var(--accent);font-weight:500}
+section{border-top:none}
+.pub{border-left:4px solid var(--accent)}
+.tag{color:var(--accent-dark);background:#DDF1ED;border-color:#B5DDD5}
+section.band .tag{background:#DDF1ED}
+.card,.skillbox{border-radius:8px}
+.card{box-shadow:0 2px 10px #06332F14}
+.card:hover{border-color:var(--accent)}
+.card .thumb{border-bottom:none;background:repeating-linear-gradient(90deg,#FFFFFF1A 0 1px,transparent 1px 32px),
+  repeating-linear-gradient(0deg,#FFFFFF1A 0 1px,transparent 1px 32px),linear-gradient(135deg,#087568,#06332F)}
+.card:nth-child(2) .thumb{background:repeating-linear-gradient(45deg,#FFFFFF1F 0 2px,transparent 2px 26px),linear-gradient(135deg,#E59A1C,#A9530F)}
+.skillbox{border-top:4px solid var(--accent)}
+.skillbox b,.contact-grid b,.facts dt{color:var(--accent)}
+.contact-grid{border-radius:8px}
+.contact-grid a:hover{background:#DDF1ED}
+.contact-grid span{font-weight:500}
+section.tint{background:#DDF1ED;box-shadow:0 0 0 100vmax #DDF1ED}
+.ref{border-left:4px solid var(--accent)}
+footer{border-top:none}
+@media (max-width:820px){.card .thumb{aspect-ratio:16/6}}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}
 }
